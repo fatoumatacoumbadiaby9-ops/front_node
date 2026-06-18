@@ -27,7 +27,7 @@ const Inscription = () => {
     prenom: prenom,
     nom: nom,
     email: email,
-    motDePasse: password  // ✅ motDePasse au lieu de password
+    password: password
 };
 
         try {
